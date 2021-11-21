@@ -16,8 +16,3 @@ this project has public repo which is not completed yet.
 	    <version>Tag</version>
 	</dependency>`
 
-***
-
-***
-
-***

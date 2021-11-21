@@ -2,8 +2,8 @@ Welcome to the AbilityClasses wiki!
 well im a bit beginner in creating wiki so dont hate me for describing bad :)
 this project has public repo which is not completed yet.
 
-**API USAGE : **
-Maven : 
+
+#  Maven : 
 `<repositories>
 		<repository>
 		    <id>jitpack.io</id>
@@ -15,3 +15,9 @@ Maven :
 	    <artifactId>KnockBackFFA</artifactId>
 	    <version>Tag</version>
 	</dependency>`
+
+***
+
+***
+
+***

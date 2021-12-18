@@ -42,7 +42,7 @@ it should looks like this :
         lore.add("Type : " + "Offensive"); //line 2
         lore.add(ChatColor.YELLOW + "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐");//line 3 (you can add more lines if you want 
         String coolName = "&bcool".replace("&","§"); //Name of your class in the joinGUI
-        AbilityClassAPI.create(cool.replace("&","§"), cool, coolMeta,lore,"cool",3); //Adding the class into GUI
+        AbilityClassAPI.create(coolName.replace("&","§"), cool, coolMeta,lore,"cool",3); //Adding the class into GUI
     }
 ```
 
